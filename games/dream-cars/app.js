@@ -119,27 +119,41 @@ const CARS_DB = [
 // 2. BUILT-IN TRACKS DATABASE (WITH FIGURE-8 OVERPASS CROSSOVER)
 // ============================================================================
 const DEFAULT_WAYPOINTS = [
-  { x: 611, y: 833 }, { x: 512, y: 882 }, { x: 381, y: 881 }, { x: 276, y: 821 },
-  { x: 213, y: 753 }, { x: 180, y: 666 }, { x: 167, y: 571 }, { x: 164, y: 463 },
-  { x: 184, y: 366 }, { x: 239, y: 286 }, { x: 309, y: 229 }, { x: 405, y: 199 },
-  { x: 518, y: 199 }, { x: 598, y: 213 }, { x: 668, y: 256 }, { x: 748, y: 322 },
-  { x: 823, y: 394 }, { x: 907, y: 474 }, { x: 986, y: 552 }, { x: 1067, y: 640 },
-  { x: 1151, y: 733 }, { x: 1247, y: 811 }, { x: 1365, y: 870 }, { x: 1485, y: 888 },
-  { x: 1581, y: 854 }, { x: 1660, y: 791 }, { x: 1713, y: 720 }, { x: 1738, y: 618 },
-  { x: 1742, y: 541 }, { x: 1740, y: 444 }, { x: 1718, y: 353 }, { x: 1663, y: 263 },
-  { x: 1576, y: 202 }, { x: 1482, y: 187 }, { x: 1376, y: 206 }, { x: 1282, y: 251 },
-  { x: 1210, y: 305 }, { x: 1148, y: 358 }, { x: 1088, y: 416 }, { x: 1038, y: 464 },
-  { x: 990, y: 511 }, { x: 928, y: 573 }, { x: 863, y: 641 }, { x: 815, y: 689 },
-  { x: 748, y: 752 }, { x: 674, y: 807 }
+  { x: 475, y: 912, lw: 30, rw: 32 }, { x: 353, y: 889, lw: 30, rw: 32 }, { x: 255, y: 818, lw: 37, rw: 39 }, { x: 179, y: 726, lw: 51, rw: 52 },
+  { x: 170, y: 590, lw: 57, rw: 57 }, { x: 171, y: 455, lw: 58, rw: 59 }, { x: 197, y: 323, lw: 62, rw: 62 }, { x: 271, y: 224, lw: 62, rw: 62 },
+  { x: 377, y: 166, lw: 54, rw: 54 }, { x: 493, y: 176, lw: 40, rw: 39 }, { x: 612, y: 220, lw: 32, rw: 32 }, { x: 726, y: 319, lw: 32, rw: 32 },
+  { x: 855, y: 412, lw: 33, rw: 34 }, { x: 965, y: 520, lw: 34, rw: 34 }, { x: 1080, y: 635, lw: 33, rw: 33 }, { x: 1195, y: 760, lw: 31, rw: 32 },
+  { x: 1339, y: 880, lw: 30, rw: 32 }, { x: 1480, y: 908, lw: 31, rw: 31 }, { x: 1603, y: 869, lw: 32, rw: 31 }, { x: 1694, y: 777, lw: 34, rw: 32 },
+  { x: 1728, y: 647, lw: 41, rw: 39 }, { x: 1750, y: 515, lw: 47, rw: 45 }, { x: 1716, y: 380, lw: 48, rw: 45 }, { x: 1672, y: 252, lw: 54, rw: 52 },
+  { x: 1574, y: 180, lw: 52, rw: 50 }, { x: 1456, y: 174, lw: 39, rw: 37 }, { x: 1333, y: 204, lw: 32, rw: 31 }, { x: 1221, y: 295, lw: 32, rw: 31 },
+  { x: 1105, y: 392, lw: 33, rw: 33 }, { x: 995, y: 502, lw: 34, rw: 34 }, { x: 875, y: 612, lw: 33, rw: 33 }, { x: 750, y: 728, lw: 31, rw: 31 },
+  { x: 614, y: 851, lw: 30, rw: 31 }
+];
+
+const INDUSTRIAL_WAYPOINTS = [
+  { x: 700, y: 954, lw: 39, rw: 35 }, { x: 450, y: 957, lw: 38, rw: 35 }, { x: 263, y: 953, lw: 37, rw: 35 }, { x: 164, y: 882, lw: 37, rw: 34 },
+  { x: 133, y: 756, lw: 37, rw: 34 }, { x: 133, y: 579, lw: 36, rw: 34 }, { x: 149, y: 423, lw: 34, rw: 35 }, { x: 229, y: 313, lw: 34, rw: 35 },
+  { x: 351, y: 266, lw: 35, rw: 36 }, { x: 520, y: 260, lw: 37, rw: 37 }, { x: 750, y: 260, lw: 38, rw: 38 }, { x: 960, y: 255, lw: 37, rw: 37 },
+  { x: 1124, y: 193, lw: 35, rw: 34 }, { x: 1293, y: 101, lw: 34, rw: 33 }, { x: 1495, y: 98, lw: 34, rw: 33 }, { x: 1666, y: 134, lw: 35, rw: 33 },
+  { x: 1757, y: 249, lw: 34, rw: 35 }, { x: 1764, y: 360, lw: 33, rw: 35 }, { x: 1697, y: 476, lw: 37, rw: 33 }, { x: 1526, y: 528, lw: 41, rw: 32 },
+  { x: 1340, y: 490, lw: 39, rw: 35 }, { x: 1210, y: 538, lw: 38, rw: 39 }, { x: 1182, y: 651, lw: 38, rw: 40 }, { x: 1301, y: 760, lw: 38, rw: 40 },
+  { x: 1457, y: 730, lw: 37, rw: 41 }, { x: 1607, y: 668, lw: 35, rw: 42 }, { x: 1727, y: 709, lw: 35, rw: 40 }, { x: 1776, y: 820, lw: 37, rw: 37 },
+  { x: 1705, y: 931, lw: 37, rw: 36 }, { x: 1545, y: 957, lw: 37, rw: 36 }, { x: 1280, y: 957, lw: 37, rw: 36 }, { x: 990, y: 957, lw: 38, rw: 35 }
 ];
 
 // Elevated Bridge Deck Polygon (4-Layer Z-Depth Overpass between railings)
 const BRIDGE_DECK_POLYGON = [
-  { x: 816, y: 556 },
-  { x: 1166, y: 251 },
-  { x: 1236, y: 310 },
-  { x: 886, y: 620 }
+  { x: 1210, y: 265 },
+  { x: 1295, y: 350 },
+  { x: 985, y: 595 },
+  { x: 900, y: 510 }
 ];
+
+const CLASSIC_BRIDGE_CONFIG = {
+  polygon: BRIDGE_DECK_POLYGON,
+  underpassStart: 0.34,
+  underpassEnd: 0.44
+};
 
 const TRACKS_DB = {
   classic: {
@@ -147,8 +161,10 @@ const TRACKS_DB = {
     name: 'Grand Prix Paddock',
     src: 'tracks/classic.jpg',
     fallbackSrc: 'assets/track_classic_hd.jpg',
-    startPos: { x: 465, y: 901, angle: Math.PI },
-    startLine: { x: 478, y: 893, yMin: 843, yMax: 943, angle: Math.PI / 2, width: 100 },
+    roadHalfWidth: 44,
+    bridge: CLASSIC_BRIDGE_CONFIG,
+    startPos: { x: 475, y: 912, angle: Math.PI },
+    startLine: { x: 475, y: 912, yMin: 864, yMax: 960, angle: Math.PI, width: 96 },
     waypoints: structuredClone(DEFAULT_WAYPOINTS)
   },
   industrial: {
@@ -156,17 +172,21 @@ const TRACKS_DB = {
     name: 'Industrial Dockyard',
     src: 'tracks/industrial.jpg',
     fallbackSrc: 'assets/track_industrial_hd.jpg',
-    startPos: { x: 465, y: 901, angle: Math.PI },
-    startLine: { x: 478, y: 893, yMin: 843, yMax: 943, angle: Math.PI / 2, width: 100 },
-    waypoints: structuredClone(DEFAULT_WAYPOINTS)
+    roadHalfWidth: 38,
+    bridge: null,
+    startPos: { x: 700, y: 954, angle: Math.PI },
+    startLine: { x: 700, y: 954, yMin: 912, yMax: 996, angle: Math.PI, width: 84 },
+    waypoints: structuredClone(INDUSTRIAL_WAYPOINTS)
   },
   custom_grand_prix_paddock_custom: {
     id: 'custom_grand_prix_paddock_custom',
     name: 'Grand Prix Paddock Custom',
     src: 'tracks/grand_prix_paddock_custom.jpg',
     fallbackSrc: 'assets/track_classic_hd.jpg',
-    startPos: { x: 465, y: 901, angle: Math.PI },
-    startLine: { x: 478, y: 893, yMin: 843, yMax: 943, angle: Math.PI / 2, width: 100 },
+    roadHalfWidth: 44,
+    bridge: CLASSIC_BRIDGE_CONFIG,
+    startPos: { x: 475, y: 912, angle: Math.PI },
+    startLine: { x: 475, y: 912, yMin: 864, yMax: 960, angle: Math.PI, width: 96 },
     waypoints: structuredClone(DEFAULT_WAYPOINTS)
   }
 };
@@ -518,6 +538,231 @@ class CarRenderer {
 }
 
 // ============================================================================
+// 4.5 CLOSED CATMULL-ROM SPLINE ENGINE & PER-NODE TRACK LIMITS
+// ============================================================================
+const trackSplineCache = new WeakMap();
+
+function wrapAngleRad(a) {
+  while (a < -Math.PI) a += Math.PI * 2;
+  while (a > Math.PI) a -= Math.PI * 2;
+  return a;
+}
+
+function getTrackSpline(trk) {
+  if (!trk || !trk.waypoints || trk.waypoints.length < 3) return null;
+  const cached = trackSplineCache.get(trk);
+  if (cached && cached.wpRef === trk.waypoints && cached.wpLen === trk.waypoints.length) {
+    return cached;
+  }
+
+  const pts = trk.waypoints;
+  const n = pts.length;
+  const roadHalfWidth = trk.roadHalfWidth || 42;
+
+  const dense = [];
+  for (let i = 0; i < n; i++) {
+    const p0 = pts[(i - 1 + n) % n];
+    const p1 = pts[i];
+    const p2 = pts[(i + 1) % n];
+    const p3 = pts[(i + 2) % n];
+    const segLen = Math.hypot(p2.x - p1.x, p2.y - p1.y);
+    const subSteps = Math.max(6, Math.ceil(segLen / 4));
+    const lw1 = typeof p1.lw === 'number' ? p1.lw : roadHalfWidth;
+    const lw2 = typeof p2.lw === 'number' ? p2.lw : roadHalfWidth;
+    const rw1 = typeof p1.rw === 'number' ? p1.rw : roadHalfWidth;
+    const rw2 = typeof p2.rw === 'number' ? p2.rw : roadHalfWidth;
+
+    for (let s = 0; s < subSteps; s++) {
+      const t = s / subSteps;
+      const t2 = t * t;
+      const t3 = t2 * t;
+      const x = 0.5 * (
+        (2 * p1.x) +
+        (-p0.x + p2.x) * t +
+        (2 * p0.x - 5 * p1.x + 4 * p2.x - p3.x) * t2 +
+        (-p0.x + 3 * p1.x - 3 * p2.x + p3.x) * t3
+      );
+      const y = 0.5 * (
+        (2 * p1.y) +
+        (-p0.y + p2.y) * t +
+        (2 * p0.y - 5 * p1.y + 4 * p2.y - p3.y) * t2 +
+        (-p0.y + 3 * p1.y - 3 * p2.y + p3.y) * t3
+      );
+      dense.push({
+        x, y,
+        lw: lw1 + (lw2 - lw1) * t,
+        rw: rw1 + (rw2 - rw1) * t
+      });
+    }
+  }
+
+  const cumLen = [0];
+  let totalLength = 0;
+  for (let i = 1; i <= dense.length; i++) {
+    const a = dense[i - 1];
+    const b = dense[i % dense.length];
+    totalLength += Math.hypot(b.x - a.x, b.y - a.y);
+    cumLen.push(totalLength);
+  }
+
+  const targetSpacing = 10;
+  const nodeCount = Math.max(40, Math.round(totalLength / targetSpacing));
+  const step = totalLength / nodeCount;
+  const nodes = [];
+  let dIdx = 0;
+  for (let i = 0; i < nodeCount; i++) {
+    const targetS = i * step;
+    while (dIdx < dense.length - 1 && cumLen[dIdx + 1] < targetS) dIdx++;
+    const segStart = cumLen[dIdx];
+    const segEnd = cumLen[dIdx + 1];
+    const alpha = segEnd > segStart ? (targetS - segStart) / (segEnd - segStart) : 0;
+    const pA = dense[dIdx];
+    const pB = dense[(dIdx + 1) % dense.length];
+    nodes.push({
+      x: pA.x + (pB.x - pA.x) * alpha,
+      y: pA.y + (pB.y - pA.y) * alpha,
+      lw: pA.lw + (pB.lw - pA.lw) * alpha,
+      rw: pA.rw + (pB.rw - pA.rw) * alpha,
+      s: targetS,
+      tx: 1, ty: 0, nx: 0, ny: 1,
+      angle: 0,
+      curvature: 0,
+      absCurvature: 0,
+      speedLimit: 1.0,
+      racingOffset: 0
+    });
+  }
+
+  for (let i = 0; i < nodeCount; i++) {
+    const prev = nodes[(i - 1 + nodeCount) % nodeCount];
+    const next = nodes[(i + 1) % nodeCount];
+    const dx = next.x - prev.x;
+    const dy = next.y - prev.y;
+    const len = Math.hypot(dx, dy) || 1;
+    nodes[i].tx = dx / len;
+    nodes[i].ty = dy / len;
+    nodes[i].nx = -nodes[i].ty;
+    nodes[i].ny = nodes[i].tx;
+    nodes[i].angle = Math.atan2(nodes[i].ty, nodes[i].tx);
+  }
+
+  const rawCurv = new Array(nodeCount);
+  for (let i = 0; i < nodeCount; i++) {
+    const prev = nodes[(i - 2 + nodeCount) % nodeCount];
+    const next = nodes[(i + 2) % nodeCount];
+    rawCurv[i] = wrapAngleRad(next.angle - prev.angle) / (4 * step);
+  }
+
+  for (let i = 0; i < nodeCount; i++) {
+    let sum = 0;
+    for (let k = -3; k <= 3; k++) sum += rawCurv[(i + k + nodeCount) % nodeCount];
+    const c = sum / 7;
+    nodes[i].curvature = c;
+    nodes[i].absCurvature = Math.abs(c);
+    const maxApex = Math.min(nodes[i].lw, nodes[i].rw) * 0.36;
+    nodes[i].racingOffset = Math.max(-maxApex, Math.min(maxApex, c * 2200));
+  }
+
+  const smoothOff = new Array(nodeCount);
+  for (let i = 0; i < nodeCount; i++) {
+    let sum = 0;
+    for (let k = -8; k <= 8; k++) sum += nodes[(i + k + nodeCount) % nodeCount].racingOffset;
+    smoothOff[i] = sum / 17;
+  }
+  for (let i = 0; i < nodeCount; i++) nodes[i].racingOffset = smoothOff[i];
+
+  for (let i = 0; i < nodeCount; i++) {
+    const vCorner = 1.0 / Math.sqrt(1.0 + nodes[i].absCurvature * 210.0);
+    nodes[i].speedLimit = Math.max(0.42, Math.min(1.0, vCorner));
+  }
+
+  const brakeDecelPerPx = 0.0022;
+  for (let pass = 0; pass < 2; pass++) {
+    for (let i = nodeCount - 1; i >= 0; i--) {
+      const next = nodes[(i + 1) % nodeCount];
+      const maxAllow = Math.sqrt(next.speedLimit * next.speedLimit + 2 * brakeDecelPerPx * step);
+      if (maxAllow < nodes[i].speedLimit) nodes[i].speedLimit = maxAllow;
+    }
+  }
+
+  let startNodeIdx = 0;
+  if (trk.startPos) {
+    let bestD = Infinity;
+    for (let i = 0; i < nodeCount; i++) {
+      const d = Math.hypot(nodes[i].x - trk.startPos.x, nodes[i].y - trk.startPos.y);
+      if (d < bestD) { bestD = d; startNodeIdx = i; }
+    }
+  }
+
+  const splineObj = { wpRef: trk.waypoints, wpLen: trk.waypoints.length, nodes, nodeCount, step, totalLength, roadHalfWidth, startNodeIdx };
+  trackSplineCache.set(trk, splineObj);
+  return splineObj;
+}
+
+function sampleSplineAtS(spline, s) {
+  const wrappedS = ((s % spline.totalLength) + spline.totalLength) % spline.totalLength;
+  const fIdx = wrappedS / spline.step;
+  const idx0 = Math.floor(fIdx) % spline.nodeCount;
+  const idx1 = (idx0 + 1) % spline.nodeCount;
+  const frac = fIdx - Math.floor(fIdx);
+  const a = spline.nodes[idx0];
+  const b = spline.nodes[idx1];
+  const nx = a.nx + (b.nx - a.nx) * frac;
+  const ny = a.ny + (b.ny - a.ny) * frac;
+  const nLen = Math.hypot(nx, ny) || 1;
+  return {
+    x: a.x + (b.x - a.x) * frac,
+    y: a.y + (b.y - a.y) * frac,
+    nx: nx / nLen,
+    ny: ny / nLen,
+    tx: a.tx,
+    ty: a.ty,
+    angle: a.angle,
+    speedLimit: a.speedLimit + (b.speedLimit - a.speedLimit) * frac,
+    racingOffset: a.racingOffset + (b.racingOffset - a.racingOffset) * frac,
+    lw: a.lw + (b.lw - a.lw) * frac,
+    rw: a.rw + (b.rw - a.rw) * frac,
+    idx: idx0,
+    s: wrappedS
+  };
+}
+
+function projectOntoSpline(spline, x, y, hintIdx) {
+  const n = spline.nodeCount;
+  const nodes = spline.nodes;
+  let bestIdx = ((hintIdx % n) + n) % n;
+  let bestDistSq = Infinity;
+
+  for (let offset = -18; offset <= 32; offset++) {
+    const idx = (bestIdx + offset + n) % n;
+    const pt = nodes[idx];
+    const dx = x - pt.x;
+    const dy = y - pt.y;
+    const dSq = dx * dx + dy * dy;
+    if (dSq < bestDistSq) { bestDistSq = dSq; bestIdx = idx; }
+  }
+
+  if (bestDistSq > 180 * 180) {
+    for (let i = 0; i < n; i++) {
+      const pt = nodes[i];
+      const dx = x - pt.x;
+      const dy = y - pt.y;
+      const dSq = dx * dx + dy * dy;
+      if (dSq < bestDistSq) { bestDistSq = dSq; bestIdx = i; }
+    }
+  }
+
+  const pt = nodes[bestIdx];
+  const dx = x - pt.x;
+  const dy = y - pt.y;
+  const lateralOffset = dx * pt.nx + dy * pt.ny;
+  const alongOffset = dx * pt.tx + dy * pt.ty;
+  const s = ((pt.s + alongOffset) % spline.totalLength + spline.totalLength) % spline.totalLength;
+
+  return { idx: bestIdx, s, progress: s / spline.totalLength, lateralOffset, distSq: bestDistSq, node: pt };
+}
+
+// ============================================================================
 // 5. VEHICLE ENTITY (MATHEMATICAL DYNAMICS & AI CONTROLLER)
 // ============================================================================
 class Vehicle {
@@ -536,7 +781,7 @@ class Vehicle {
     this.angle = config.angle ?? Math.PI;
     this.steerInput = 0;
 
-    // Race Progress & Anti-Cheat State
+    // Race Progress & Spline State
     this.lap = 1;
     this.hasPassedMidpoint = false;
     this.finished = false;
@@ -544,6 +789,10 @@ class Vehicle {
     this.lastLineSign = null;
     this.waypointIndex = 0;
     this.totalProgress = 0;
+    this.splineIdx = config.splineIdx || 0;
+    this.splineS = config.splineS || 0;
+    this.splineProgress = config.splineProgress || 0;
+    this.lateralOffset = config.lateralOffset || 0;
 
     // Surface & Telemetry Flags
     this.surface = 'ASPHALT'; // ASPHALT, GRASS SLOWDOWN, CORNER SLIP
@@ -554,26 +803,19 @@ class Vehicle {
     // AI Specific State
     this.speed = 0;
     this.aiSkill = config.aiSkill || 1.0;
-    this.aiLateralOffset = (Math.random() - 0.5) * 14;
+    this.preferredLane = config.preferredLane || 0;
+    this.currentLaneOffset = config.lateralOffset || 0;
+    this.aiLateralOffset = config.lateralOffset || 0;
     this.debugProbes = [];
   }
 
-  /**
-   * 3D Overpass / Underpass Bridge Elevation Check:
-   * Position within bridge bounds (x: 740..1340, y: 200..700)
-   * Underpass cars travel Down-Right (vx > 0), Overpass bridge deck cars travel Up-Left (vx < 0).
-   */
-  updateElevation() {
-    if (this.x >= 740 && this.x <= 1340 && this.y >= 200 && this.y <= 700) {
-      const cosA = Math.cos(this.angle);
-      if (Math.abs(this.vx) > 0.05) {
-        this.onUnderpass = this.vx > 0;
-      } else {
-        this.onUnderpass = cosA > 0;
-      }
-    } else {
+  updateElevation(track) {
+    if (!track || !track.bridge) {
       this.onUnderpass = false;
+      return;
     }
+    const p = this.splineProgress || 0;
+    this.onUnderpass = p >= track.bridge.underpassStart && p <= track.bridge.underpassEnd;
   }
 }
 
@@ -673,7 +915,7 @@ class DreamCarsEngine {
   // ASSET PRELOADING & TRACK BAKING
   // --------------------------------------------------------------------------
   preloadTracks() {
-    Object.values(TRACKS_DB).forEach((track) => {
+    const loadImageForTrack = (track) => {
       const img = new Image();
       img.onload = () => {
         this.trackImages.set(track.id, img);
@@ -689,7 +931,32 @@ class DreamCarsEngine {
         }
       };
       img.src = track.src;
-    });
+    };
+
+    Object.values(TRACKS_DB).forEach(loadImageForTrack);
+
+    // Also load/refresh track definitions from tracks/manifest.json if available
+    if (typeof fetch === 'function') {
+      fetch('tracks/manifest.json')
+        .then((res) => (res.ok ? res.json() : null))
+        .then((list) => {
+          if (!Array.isArray(list)) return;
+          list.forEach((filename) => {
+            fetch(`tracks/${filename}`)
+              .then((r) => (r.ok ? r.json() : null))
+              .then((data) => {
+                if (!data || !data.waypoints) return;
+                const key = data.id || filename.replace('.json', '');
+                const existing = TRACKS_DB[key] || {};
+                TRACKS_DB[key] = { ...existing, ...data, id: key };
+                if (!this.trackImages.has(key)) loadImageForTrack(TRACKS_DB[key]);
+                else this.renderTrackCards();
+              })
+              .catch(() => {});
+          });
+        })
+        .catch(() => {});
+    }
   }
 
   bakeTrackLayers(track) {
@@ -699,18 +966,20 @@ class DreamCarsEngine {
     if (img && img.complete && img.naturalWidth > 0) {
       this.collisionCtx.drawImage(img, 0, 0, 1920, 1080);
     } else {
-      // Fallback procedural track surface if image not yet ready
       this.drawProceduralTrackFallback(this.collisionCtx, track);
     }
 
-    // Cache pixel array for instant O(1) terrain sampling at 60 FPS
     this.collisionPixels = this.collisionCtx.getImageData(0, 0, 1920, 1080).data;
 
-    // Pre-bake Layer 6: Elevated Bridge Deck Overlay clipped to bridge railings
+    // Pre-bake Layer 6: Elevated Bridge Deck Overlay (ONLY for tracks with a bridge!)
     this.bridgeOverlayCtx.clearRect(0, 0, 1920, 1080);
+    if (!track || !track.bridge || !Array.isArray(track.bridge.polygon) || track.bridge.polygon.length < 3) {
+      return;
+    }
+
     this.bridgeOverlayCtx.save();
     this.bridgeOverlayCtx.beginPath();
-    BRIDGE_DECK_POLYGON.forEach((pt, idx) => {
+    track.bridge.polygon.forEach((pt, idx) => {
       if (idx === 0) this.bridgeOverlayCtx.moveTo(pt.x, pt.y);
       else this.bridgeOverlayCtx.lineTo(pt.x, pt.y);
     });
@@ -723,10 +992,6 @@ class DreamCarsEngine {
       this.drawProceduralTrackFallback(this.bridgeOverlayCtx, track);
     }
 
-    // Subtle rail edge highlight on the elevated bridge deck
-    this.bridgeOverlayCtx.strokeStyle = 'rgba(255, 255, 255, 0.25)';
-    this.bridgeOverlayCtx.lineWidth = 2;
-    this.bridgeOverlayCtx.stroke();
     this.bridgeOverlayCtx.restore();
   }
 
@@ -811,6 +1076,7 @@ class DreamCarsEngine {
     this.vehicles = [];
 
     const totalCars = 16;
+    const spline = getTrackSpline(track);
     const startAngle = track.startPos.angle ?? Math.PI;
     const forward = { x: Math.cos(startAngle), y: Math.sin(startAngle) };
     const right = { x: -Math.sin(startAngle), y: Math.cos(startAngle) };
@@ -818,15 +1084,33 @@ class DreamCarsEngine {
     // Build AI car pool based on Opponent Selection Rules
     const p1Spec = CARS_DB[this.playerConfigs[0].carId];
     const aiPool = this.buildAICarPool(p1Spec);
+    const lanePattern = [-0.55, 0.55, -0.25, 0.25, 0, -0.45, 0.45, -0.15, 0.15];
 
     for (let slot = 0; slot < totalCars; slot++) {
       const row = Math.floor(slot / 2);
       const col = slot % 2; // 0 = left column, 1 = right column
-      const backDist = 36 + row * 52 + (col === 1 ? 18 : 0);
-      const latOffset = (col === 0 ? -1 : 1) * 18;
+      let spawnX, spawnY, spawnAngle, splineIdx = 0, splineS = 0, splineProgress = 0, latOffset = 0, preferredLane = 0;
 
-      const spawnX = track.startPos.x - forward.x * backDist + right.x * latOffset;
-      const spawnY = track.startPos.y - forward.y * backDist + right.y * latOffset;
+      if (spline) {
+        const startS = spline.nodes[spline.startNodeIdx].s;
+        const gridBackDist = 24 + row * 40 + (col === 1 ? 14 : 0);
+        const sample = sampleSplineAtS(spline, startS - gridBackDist);
+        const maxGridLat = Math.min(15, Math.min(sample.lw, sample.rw) * 0.42);
+        latOffset = (col === 0 ? -1 : 1) * maxGridLat;
+        spawnX = sample.x + sample.nx * latOffset;
+        spawnY = sample.y + sample.ny * latOffset;
+        spawnAngle = sample.angle;
+        splineIdx = sample.idx;
+        splineS = sample.s;
+        splineProgress = sample.s / spline.totalLength;
+        preferredLane = lanePattern[slot % lanePattern.length] * (spline.roadHalfWidth * 0.42);
+      } else {
+        const backDist = 36 + row * 52 + (col === 1 ? 18 : 0);
+        latOffset = (col === 0 ? -1 : 1) * 18;
+        spawnX = track.startPos.x - forward.x * backDist + right.x * latOffset;
+        spawnY = track.startPos.y - forward.y * backDist + right.y * latOffset;
+        spawnAngle = startAngle;
+      }
 
       const isHuman = slot < this.numPlayers;
       let spec, customColor, name;
@@ -850,12 +1134,16 @@ class DreamCarsEngine {
         customColor,
         x: spawnX,
         y: spawnY,
-        angle: startAngle,
-        aiSkill: this.aiDifficulty * (0.95 + Math.random() * 0.09)
+        angle: spawnAngle,
+        splineIdx,
+        splineS,
+        splineProgress,
+        lateralOffset: latOffset,
+        preferredLane,
+        aiSkill: this.aiDifficulty * (0.94 + ((slot * 7) % 10) * 0.01)
       });
 
-      // Set initial waypoint target ahead of startPos
-      v.waypointIndex = 1 % track.waypoints.length;
+      v.updateElevation(track);
       this.vehicles.push(v);
     }
 
@@ -913,96 +1201,133 @@ class DreamCarsEngine {
   // --------------------------------------------------------------------------
   // 2. VEHICLE DYNAMICS & MATHEMATICAL PHYSICS ENGINE
   // --------------------------------------------------------------------------
-  updateHumanPhysics(car, controls, track) {
-    car.updateElevation();
+  // --------------------------------------------------------------------------
+  // UNIFIED SUPERCARS II CAR PHYSICS (SHARED BY HUMAN & AI) + TRACK LIMITS
+  // --------------------------------------------------------------------------
+  stepCarPhysics(car, throttle, brake, targetSteer, track, spline) {
+    const proj = projectOntoSpline(spline, car.x, car.y, car.splineIdx || 0);
+    const prevProgress = typeof car.splineProgress === 'number' ? car.splineProgress : proj.progress;
+    car.splineIdx = proj.idx;
+    car.splineS = proj.s;
+    car.splineProgress = proj.progress;
+    car.lateralOffset = proj.lateralOffset;
+    car.updateElevation(track);
 
-    // Nose sensor coordinates for pixel-based terrain sampling
-    const noseX = car.x + Math.cos(car.angle) * (car.spec.width * 0.42);
-    const noseY = car.y + Math.sin(car.angle) * (car.spec.width * 0.42);
-    const terrain = this.sampleSurfaceAt(noseX, noseY, car.onUnderpass, track);
-    car.isOffroad = terrain === 'GRASS' || terrain === 'SAND';
+    const localEdge = proj.lateralOffset < 0
+      ? (proj.node.lw || spline.roadHalfWidth)
+      : (proj.node.rw || spline.roadHalfWidth);
+    const absLat = Math.abs(proj.lateralOffset);
+    car.isOffroad = absLat > (localEdge + 1);
 
-    // 1. Orientation & Velocity Decomposition
-    const forward = { x: Math.cos(car.angle), y: Math.sin(car.angle) };
-    const right = { x: -Math.sin(car.angle), y: Math.cos(car.angle) };
+    // Crisp Supercars II steering response
+    const steerLerp = car.isAI ? 0.42 : 0.36;
+    car.steerInput += (targetSteer - car.steerInput) * steerLerp;
 
-    let forwardVel = car.vx * forward.x + car.vy * forward.y;
-    let lateralVel = car.vx * right.x + car.vy * right.y;
+    let forwardX = Math.cos(car.angle);
+    let forwardY = Math.sin(car.angle);
+    let rightX = -Math.sin(car.angle);
+    let rightY = Math.cos(car.angle);
 
-    // 2. Dynamic Torque & Drag Acceleration Curve
-    const effectiveMaxSpeed = car.isOffroad ? car.spec.maxSpeed * 0.4 : car.spec.maxSpeed;
-    const currentSpeed = Math.hypot(car.vx, car.vy);
-    const currentSpeedRatio = Math.min(1.0, Math.abs(forwardVel) / Math.max(0.1, effectiveMaxSpeed));
+    let forwardVel = car.vx * forwardX + car.vy * forwardY;
+    let lateralVel = car.vx * rightX + car.vy * rightY;
 
-    const dragAtMax = effectiveMaxSpeed * (1.0 - car.spec.drag);
-    const launchAccel = Math.max(car.spec.acceleration * 1.65, dragAtMax * 1.55);
-    const torqueCurve = 1.0 - 0.70 * Math.pow(currentSpeedRatio, 1.1);
-    const enginePower = Math.max(dragAtMax * 1.08, launchAccel * torqueCurve);
+    const drag = car.spec.drag || 0.990;
+    const effectiveMaxSpeed = car.isOffroad ? car.spec.maxSpeed * 0.72 : car.spec.maxSpeed;
+    const currentMoveSpeed = Math.abs(forwardVel);
+    const currentSpeedRatio = Math.min(1.0, currentMoveSpeed / Math.max(0.1, effectiveMaxSpeed));
 
-    if (controls.up) {
-      if (forwardVel < effectiveMaxSpeed) {
-        forwardVel += enginePower;
-      }
-    } else if (controls.down) {
-      if (forwardVel > 0.15) {
-        // High-power hydraulic braking
-        forwardVel -= car.spec.acceleration * 2.1;
-      } else {
-        // Reverse gear capped at effectiveMaxSpeed * 0.4
-        const revCap = -effectiveMaxSpeed * 0.4;
-        if (forwardVel > revCap) {
-          forwardVel -= enginePower * 0.85;
-        }
+    const dragAtMax = effectiveMaxSpeed * (1.0 - drag);
+    const launchAccel = Math.max(car.spec.acceleration * 1.45, dragAtMax * 1.9);
+    const torqueCurve = 1.0 - 0.62 * Math.pow(currentSpeedRatio, 1.05);
+    const enginePower = Math.max(dragAtMax * 1.15, launchAccel * torqueCurve);
+
+    if (throttle > 0) {
+      forwardVel += enginePower * throttle;
+    }
+    if (brake > 0) {
+      if (forwardVel > 0.08) {
+        forwardVel -= Math.max(enginePower * 1.45, 0.055) * brake;
+        if (forwardVel < 0) forwardVel = 0;
+      } else if (!car.isAI) {
+        forwardVel -= enginePower * 0.75 * brake;
       }
     }
 
-    // Offroad deceleration & kickup particles
-    if (car.isOffroad) {
-      forwardVel *= 0.93;
-      if (forwardVel > effectiveMaxSpeed) {
-        forwardVel = effectiveMaxSpeed;
-      }
-      if (currentSpeed > 0.35 && Math.random() < 0.65) {
-        this.spawnSurfaceParticles(car, terrain);
-      }
-    }
-
-    // 3. Motion-Dependent Ackermann Steering
-    let targetSteer = 0;
-    if (controls.left) targetSteer -= 1;
-    if (controls.right) targetSteer += 1;
-    car.steerInput += (targetSteer - car.steerInput) * 0.22;
-
-    const moveSpeed = Math.hypot(car.vx, car.vy);
-    const motionTurnFactor = Math.min(1.0, moveSpeed / 0.35);
-    const speedRatio = Math.min(1.0, moveSpeed / car.spec.maxSpeed);
-    const turnSensitivity = 0.70 + (1.0 - speedRatio) * 0.30;
-    const actualTurn = car.spec.turnSpeed * car.steerInput * turnSensitivity * motionTurnFactor;
+    const moveSpeed = Math.abs(forwardVel);
+    const speedRatio = Math.min(1.0, moveSpeed / Math.max(0.1, car.spec.maxSpeed));
+    const motionTurnFactor = Math.min(1.0, moveSpeed / 0.28);
+    const turnSensitivity = 0.78 + (1.0 - speedRatio) * 0.28;
+    const actualTurn = (car.spec.turnSpeed || 0.055) * 1.08 * car.steerInput * turnSensitivity * motionTurnFactor;
 
     if (forwardVel >= -0.02) {
-      car.angle += actualTurn;
+      car.angle = wrapAngleRad(car.angle + actualTurn);
     } else {
-      car.angle -= actualTurn;
+      car.angle = wrapAngleRad(car.angle - actualTurn);
     }
 
-    // 4. Tire Grip, Lateral Drift & Persistent Skidmarks
-    lateralVel *= car.spec.lateralGrip;
+    forwardX = Math.cos(car.angle);
+    forwardY = Math.sin(car.angle);
+    rightX = -Math.sin(car.angle);
+    rightY = Math.cos(car.angle);
 
-    const newForward = { x: Math.cos(car.angle), y: Math.sin(car.angle) };
-    const newRight = { x: -Math.sin(car.angle), y: Math.cos(car.angle) };
+    if (car.isOffroad) {
+      forwardVel *= 0.965;
+      if (Math.abs(forwardVel) > effectiveMaxSpeed) forwardVel *= 0.94;
+      if (moveSpeed > 0.35 && Math.random() < 0.55) {
+        this.spawnSurfaceParticles(car, track.id === 'industrial' ? 'SAND' : 'GRASS');
+      }
+    }
 
-    car.vx = (newForward.x * forwardVel + newRight.x * lateralVel) * car.spec.drag;
-    car.vy = (newForward.y * forwardVel + newRight.y * lateralVel) * car.spec.drag;
+    forwardVel = Math.max(-effectiveMaxSpeed * 0.35, Math.min(effectiveMaxSpeed, forwardVel));
+    const grip = car.spec.lateralGrip || 0.87;
+    const effectiveGrip = car.isOffroad ? Math.min(0.92, grip + 0.04) : (grip * 0.92);
+    lateralVel *= effectiveGrip;
+
+    car.vx = (forwardX * forwardVel + rightX * lateralVel) * drag;
+    car.vy = (forwardY * forwardVel + rightY * lateralVel) * drag;
 
     car.x += car.vx;
     car.y += car.vy;
 
-    // Boundary containment
-    car.x = Math.max(24, Math.min(1896, car.x));
-    car.y = Math.max(24, Math.min(1056, car.y));
+    // SUPERCARS II ELASTIC TRACK GUARDRAILS (using exact per-node lw/rw!)
+    const postProj = projectOntoSpline(spline, car.x, car.y, car.splineIdx);
+    const postEdge = postProj.lateralOffset < 0
+      ? (postProj.node.lw || spline.roadHalfWidth)
+      : (postProj.node.rw || spline.roadHalfWidth);
+    const barrierLimit = postEdge + 8;
+
+    if (Math.abs(postProj.lateralOffset) > barrierLimit) {
+      const sign = Math.sign(postProj.lateralOffset);
+      const excess = Math.abs(postProj.lateralOffset) - barrierLimit;
+      const nx = postProj.node.nx;
+      const ny = postProj.node.ny;
+
+      car.x -= nx * sign * excess;
+      car.y -= ny * sign * excess;
+
+      const outwardVel = (car.vx * nx + car.vy * ny) * sign;
+      if (outwardVel > 0) {
+        car.vx -= nx * sign * outwardVel * 1.25;
+        car.vy -= ny * sign * outwardVel * 1.25;
+        car.vx *= 0.88;
+        car.vy *= 0.88;
+
+        if (!car.isAI && outwardVel > 0.35) {
+          this.audio.playCrashImpact(outwardVel * 0.8);
+        }
+      }
+
+      const tangentDiff = wrapAngleRad(postProj.node.angle - car.angle);
+      car.angle = wrapAngleRad(car.angle + tangentDiff * 0.14);
+      car.lateralOffset = sign * barrierLimit;
+    }
+
+    car.x = Math.max(20, Math.min(1900, car.x));
+    car.y = Math.max(20, Math.min(1060, car.y));
+    car.speed = Math.hypot(car.vx, car.vy);
 
     // Corner Slip & Persistent Rubber Skidmarks
-    car.isSlipping = Math.abs(lateralVel) > 0.12 && currentSpeed > 0.35;
+    car.isSlipping = Math.abs(lateralVel) > 0.13 && car.speed > 0.55;
     if (car.isOffroad) {
       car.surface = 'GRASS SLOWDOWN';
     } else if (car.isSlipping) {
@@ -1012,7 +1337,44 @@ class DreamCarsEngine {
       car.surface = 'ASPHALT';
     }
 
-    this.checkWaypointAndLap(car, track);
+    // Bulletproof Spline-Based Lap Counting & Standings Progress
+    if (car.splineProgress >= 0.35 && car.splineProgress <= 0.70) {
+      car.hasPassedMidpoint = true;
+    }
+    if (prevProgress > 0.85 && car.splineProgress < 0.15 && car.hasPassedMidpoint) {
+      car.lap++;
+      car.hasPassedMidpoint = false;
+
+      if (!car.isAI && car.playerIndex === 0) {
+        this.audio.playLapChime();
+        if (car.lap > this.totalLaps) {
+          car.finished = true;
+          car.finishTime = this.raceElapsedMs;
+          this.finishRace();
+        } else {
+          this.triggerHudNotification(`LAP ${car.lap} / ${this.totalLaps}`);
+        }
+      } else if (car.lap > this.totalLaps) {
+        car.finished = true;
+        car.finishTime = this.raceElapsedMs;
+      }
+    }
+
+    const effectiveProg = (!car.hasPassedMidpoint && car.splineProgress > 0.80)
+      ? (car.splineProgress - 1.0)
+      : car.splineProgress;
+    car.totalProgress = (car.lap * 100000) + (effectiveProg * 10000);
+  }
+
+  updateHumanPhysics(car, controls, track) {
+    const spline = getTrackSpline(track);
+    if (!spline) return;
+    const throttle = controls.up ? 1.0 : 0.0;
+    const brake = controls.down ? 1.0 : 0.0;
+    let steer = 0.0;
+    if (controls.left) steer -= 1.0;
+    if (controls.right) steer += 1.0;
+    this.stepCarPhysics(car, throttle, brake, steer, track, spline);
   }
 
   stampSkidmarks(car) {
@@ -1047,139 +1409,126 @@ class DreamCarsEngine {
   }
 
   // --------------------------------------------------------------------------
-  // 7. AI COMPETITORS (15 INTELLIGENT RACERS)
+  // 7. SUPERCARS II AI COMPETITORS (PURE PURSUIT + DYNAMIC LANE OVERTAKING)
   // --------------------------------------------------------------------------
   updateAIPhysics(ai, track) {
-    ai.updateElevation();
-    const wps = track.waypoints;
-    if (wps.length < 2) return;
+    const spline = getTrackSpline(track);
+    if (!spline) return;
 
-    const currWp = wps[ai.waypointIndex % wps.length];
-    const nextWp = wps[(ai.waypointIndex + 1) % wps.length];
-    const nextNextWp = wps[(ai.waypointIndex + 2) % wps.length];
+    const proj = projectOntoSpline(spline, ai.x, ai.y, ai.splineIdx || 0);
+    const currentS = proj.s;
+    const currentSpeed = Math.hypot(ai.vx, ai.vy);
 
-    const distToWp = Math.hypot(currWp.x - ai.x, currWp.y - ai.y);
+    const lookS = currentS + 55;
+    const lookNode = sampleSplineAtS(spline, lookS);
+    const maxLeftLane = Math.max(10, Math.min(proj.node.lw || spline.roadHalfWidth, lookNode.lw || spline.roadHalfWidth) - 12);
+    const maxRightLane = Math.max(10, Math.min(proj.node.rw || spline.roadHalfWidth, lookNode.rw || spline.roadHalfWidth) - 12);
+    const idealLane = Math.max(-maxLeftLane, Math.min(maxRightLane, lookNode.racingOffset + (ai.preferredLane || 0)));
 
-    // Check segment plane crossing or 65px proximity
-    const segVecX = nextWp.x - currWp.x;
-    const segVecY = nextWp.y - currWp.y;
-    const carToWpX = currWp.x - ai.x;
-    const carToWpY = currWp.y - ai.y;
-    const dotPassed = segVecX * carToWpX + segVecY * carToWpY < 0 && distToWp < 110;
+    const candidateLanes = [
+      -maxLeftLane * 0.80,
+      -maxLeftLane * 0.40,
+      0,
+      maxRightLane * 0.40,
+      maxRightLane * 0.80
+    ];
 
-    if (distToWp < 65 || dotPassed) {
-      ai.waypointIndex = (ai.waypointIndex + 1) % wps.length;
-    }
+    let blockingAheadDist = Infinity;
+    let blockingAheadSpeed = ai.spec.maxSpeed;
+    const nearbyAhead = [];
 
-    const targetWp = wps[ai.waypointIndex % wps.length];
-    let targetAngle = Math.atan2(
-      targetWp.y + ai.aiLateralOffset - ai.y,
-      targetWp.x + ai.aiLateralOffset - ai.x
-    );
+    for (let i = 0; i < this.vehicles.length; i++) {
+      const other = this.vehicles[i];
+      if (other === ai || other.onUnderpass !== ai.onUnderpass) continue;
 
-    // 2. Corner Curvature Lookahead Braking
-    const ang1 = Math.atan2(nextWp.y - currWp.y, nextWp.x - currWp.x);
-    const ang2 = Math.atan2(nextNextWp.y - nextWp.y, nextNextWp.x - nextWp.x);
-    const cornerCurvature = Math.abs(this.normalizeAngle(ang2 - ang1));
-    const cornerBrakeFactor = Math.max(0.42, 1.0 - cornerCurvature * 0.70);
+      let ds = (other.splineS || 0) - currentS;
+      if (ds < -spline.totalLength * 0.5) ds += spline.totalLength;
+      if (ds > spline.totalLength * 0.5) ds -= spline.totalLength;
 
-    // 3. Multi-Probe Track Edge & Wall Avoidance (+/- 25 deg at 16px and 32px)
-    const probeAngles = [-25 * (Math.PI / 180), 25 * (Math.PI / 180)];
-    const probeDists = [16, 32];
-    ai.debugProbes = [];
-
-    for (const pAng of probeAngles) {
-      for (const pDist of probeDists) {
-        const rayAngle = ai.angle + pAng;
-        const px = ai.x + Math.cos(rayAngle) * (ai.spec.width * 0.4 + pDist);
-        const py = ai.y + Math.sin(rayAngle) * (ai.spec.width * 0.4 + pDist);
-        const surf = this.sampleSurfaceAt(px, py, ai.onUnderpass, track);
-        const isBad = surf === 'GRASS' || surf === 'SAND';
-        ai.debugProbes.push({ x: px, y: py, bad: isBad });
-        if (isBad) {
-          if (pAng < 0) targetAngle += 0.28; // Left probe hit grass -> steer right
-          else targetAngle -= 0.28;          // Right probe hit grass -> steer left
-        }
+      if (ds > -20 && ds < 145) {
+        nearbyAhead.push({
+          ds,
+          lat: other.lateralOffset || 0,
+          speed: Math.hypot(other.vx || 0, other.vy || 0)
+        });
       }
     }
 
-    // 4. Overtaking & Spatial Awareness (Scan leading cars within 110px)
-    let speedCap = ai.spec.maxSpeed * ai.aiSkill * cornerBrakeFactor;
-    for (const other of this.vehicles) {
-      if (other === ai || other.onUnderpass !== ai.onUnderpass) continue;
-      const dx = other.x - ai.x;
-      const dy = other.y - ai.y;
-      const d = Math.hypot(dx, dy);
-      if (d < 110 && d > 1) {
-        const relAngle = Math.abs(this.normalizeAngle(Math.atan2(dy, dx) - ai.angle));
-        if (relAngle < 0.48) {
-          // Probe left and right passing lanes at 14px lateral offset
-          const rightX = -Math.sin(ai.angle);
-          const rightY = Math.cos(ai.angle);
-          const leftProbeX = ai.x + Math.cos(ai.angle) * 42 - rightX * 14;
-          const leftProbeY = ai.y + Math.sin(ai.angle) * 42 - rightY * 14;
-          const rightProbeX = ai.x + Math.cos(ai.angle) * 42 + rightX * 14;
-          const rightProbeY = ai.y + Math.sin(ai.angle) * 42 + rightY * 14;
+    let bestLane = idealLane;
+    let bestScore = -Infinity;
 
-          const leftValid = this.sampleSurfaceAt(leftProbeX, leftProbeY, ai.onUnderpass, track) === 'ASPHALT';
-          const rightValid = this.sampleSurfaceAt(rightProbeX, rightProbeY, ai.onUnderpass, track) === 'ASPHALT';
+    for (let c = 0; c < candidateLanes.length; c++) {
+      const lane = candidateLanes[c];
+      let score = -Math.abs(lane - idealLane) * 0.65 - Math.abs(lane - (ai.currentLaneOffset || 0)) * 0.35;
 
-          if (leftValid) {
-            targetAngle -= 0.22;
-          } else if (rightValid) {
-            targetAngle += 0.22;
+      for (let k = 0; k < nearbyAhead.length; k++) {
+        const nb = nearbyAhead[k];
+        const latGap = Math.abs(lane - nb.lat);
+        if (latGap < 24) {
+          if (nb.ds > 0) {
+            const proximity = (145 - nb.ds) / 145;
+            const speedPenalty = nb.speed < currentSpeed + 0.15 ? 1.4 : 0.6;
+            score -= (24 - latGap) * 4.5 * proximity * speedPenalty;
           } else {
-            // Both sides blocked -> match speed to avoid rear-ending
-            const otherSpeed = Math.hypot(other.vx, other.vy);
-            speedCap = Math.min(speedCap, otherSpeed * 0.95);
+            score -= (24 - latGap) * 6.0;
           }
         }
       }
+
+      if (score > bestScore) {
+        bestScore = score;
+        bestLane = lane;
+      }
     }
 
-    // 5. Anti-Spinout Recovery: If off-track and facing away, scan forward 1-4 waypoints
-    const noseSurf = this.sampleSurfaceAt(ai.x, ai.y, ai.onUnderpass, track);
-    if (noseSurf === 'GRASS' || noseSurf === 'SAND') {
-      speedCap *= 0.68;
-      let bestIdx = ai.waypointIndex;
-      let bestScore = Infinity;
-      for (let step = 1; step <= 4; step++) {
-        const candIdx = (ai.waypointIndex + step) % wps.length;
-        const cand = wps[candIdx];
-        const angDiff = Math.abs(this.normalizeAngle(Math.atan2(cand.y - ai.y, cand.x - ai.x) - ai.angle));
-        const dist = Math.hypot(cand.x - ai.x, cand.y - ai.y);
-        const score = dist + angDiff * 90;
-        if (score < bestScore) {
-          bestScore = score;
-          bestIdx = candIdx;
+    for (let k = 0; k < nearbyAhead.length; k++) {
+      const nb = nearbyAhead[k];
+      if (nb.ds > 10 && nb.ds < 48 && Math.abs((ai.lateralOffset || 0) - nb.lat) < 18) {
+        if (nb.ds < blockingAheadDist) {
+          blockingAheadDist = nb.ds;
+          blockingAheadSpeed = nb.speed;
         }
       }
-      ai.waypointIndex = bestIdx;
     }
 
-    // Smooth angular steering
-    const angleDiff = this.normalizeAngle(targetAngle - ai.angle);
-    const maxTurn = ai.spec.turnSpeed * 1.15;
-    ai.angle += Math.max(-maxTurn, Math.min(maxTurn, angleDiff * 0.25));
+    if (typeof ai.currentLaneOffset !== 'number') ai.currentLaneOffset = proj.lateralOffset;
+    ai.currentLaneOffset += (bestLane - ai.currentLaneOffset) * 0.055;
+    ai.currentLaneOffset = Math.max(-maxLeftLane, Math.min(maxRightLane, ai.currentLaneOffset));
 
-    // Smooth speed progression
-    if (ai.speed < speedCap) {
-      ai.speed += ai.spec.acceleration * 1.25;
-    } else {
-      ai.speed -= ai.spec.acceleration * 1.65;
+    const lookaheadDist = Math.max(44, Math.min(110, 40 + currentSpeed * 20));
+    const targetSample = sampleSplineAtS(spline, currentS + lookaheadDist);
+    const targetX = targetSample.x + targetSample.nx * ai.currentLaneOffset;
+    const targetY = targetSample.y + targetSample.ny * ai.currentLaneOffset;
+
+    ai.debugProbes = [{ x: targetX, y: targetY, bad: false }];
+
+    const desiredAngle = Math.atan2(targetY - ai.y, targetX - ai.x);
+    const angleDiff = wrapAngleRad(desiredAngle - ai.angle);
+
+    const steerGain = 1.0 / Math.max(0.18, (ai.spec.turnSpeed || 0.055) * 4.5);
+    const steer = Math.max(-1.0, Math.min(1.0, angleDiff * steerGain));
+
+    const nearSample = sampleSplineAtS(spline, currentS + 25);
+    const midSample = sampleSplineAtS(spline, currentS + 65);
+    const speedFactor = Math.min(proj.node.speedLimit, nearSample.speedLimit, midSample.speedLimit);
+
+    let desiredSpeed = ai.spec.maxSpeed * (ai.aiSkill || 0.98) * speedFactor;
+    if (Math.abs(angleDiff) > 0.55) {
+      desiredSpeed *= Math.max(0.45, 1.0 - (Math.abs(angleDiff) - 0.55) * 0.5);
     }
-    ai.speed = Math.max(0.35, Math.min(ai.spec.maxSpeed * ai.aiSkill, ai.speed));
-
-    ai.vx = Math.cos(ai.angle) * ai.speed;
-    ai.vy = Math.sin(ai.angle) * ai.speed;
-    ai.x += ai.vx;
-    ai.y += ai.vy;
-
-    if (Math.abs(angleDiff) > 0.35 && ai.speed > 1.6) {
-      this.stampSkidmarks(ai);
+    if (blockingAheadDist < 42) {
+      desiredSpeed = Math.min(desiredSpeed, Math.max(0.35, blockingAheadSpeed * 0.96));
     }
 
-    this.checkWaypointAndLap(ai, track);
+    let throttle = 0;
+    let brake = 0;
+    if (currentSpeed < desiredSpeed) {
+      throttle = Math.min(1.0, (desiredSpeed - currentSpeed) * 2.5 + 0.35);
+    } else if (currentSpeed > desiredSpeed + 0.14) {
+      brake = Math.min(1.0, (currentSpeed - desiredSpeed) * 1.8);
+    }
+
+    this.stepCarPhysics(ai, throttle, brake, steer, track, spline);
   }
 
   // --------------------------------------------------------------------------
@@ -1352,25 +1701,19 @@ class DreamCarsEngine {
     const normalVel = relVx * smallestAxis.x + relVy * smallestAxis.y;
 
     if (normalVel > 0) {
-      const restitution = 0.35;
+      const restitution = 0.32;
       const impulse = (1 + restitution) * normalVel * 0.5;
 
-      if (!carA.isAI) {
-        carA.vx -= impulse * smallestAxis.x;
-        carA.vy -= impulse * smallestAxis.y;
-      } else {
-        carA.speed = Math.max(0, carA.speed - impulse * 0.4);
-      }
+      carA.vx -= impulse * smallestAxis.x;
+      carA.vy -= impulse * smallestAxis.y;
+      carB.vx += impulse * smallestAxis.x;
+      carB.vy += impulse * smallestAxis.y;
 
-      if (!carB.isAI) {
-        carB.vx += impulse * smallestAxis.x;
-        carB.vy += impulse * smallestAxis.y;
-      } else {
-        carB.speed = Math.max(0, carB.speed - impulse * 0.4);
-      }
+      carA.speed = Math.hypot(carA.vx, carA.vy);
+      carB.speed = Math.hypot(carB.vx, carB.vy);
 
-      // Trigger metallic impact audio if human player is involved and impact speed > 0.15
-      if ((!carA.isAI || !carB.isAI) && normalVel > 0.15) {
+      // Trigger metallic impact audio if human player is involved and impact speed > 0.18
+      if ((!carA.isAI || !carB.isAI) && normalVel > 0.18) {
         this.audio.playCrashImpact(normalVel);
       }
     }
@@ -1663,35 +2006,48 @@ class DreamCarsEngine {
   }
 
   // --------------------------------------------------------------------------
-  // MAIN 60 FPS GAME LOOP
+  // MAIN 60 FPS FIXED-TIMESTEP GAME LOOP
   // --------------------------------------------------------------------------
   mainLoop(timestamp) {
-    if (this.state === 'RACING') {
-      this.raceElapsedMs = timestamp - this.raceStartTime;
-      const track = TRACKS_DB[this.selectedTrackId];
+    if (!this._lastTimestamp) this._lastTimestamp = timestamp || performance.now();
+    if (typeof this._accumulator !== 'number') this._accumulator = 0;
+    const now = timestamp || performance.now();
+    const frameDt = Math.min(80, Math.max(0, now - this._lastTimestamp));
+    this._lastTimestamp = now;
+    const FIXED_DT = 1000 / 60;
 
-      // Update Human Players (1-4P) & AI Racers
-      for (const v of this.vehicles) {
-        if (!v.isAI) {
-          const ctrl = this.getPlayerControls(v.playerIndex);
-          this.updateHumanPhysics(v, ctrl, track);
-        } else {
-          this.updateAIPhysics(v, track);
+    if (this.state === 'RACING') {
+      const track = TRACKS_DB[this.selectedTrackId];
+      this._accumulator += frameDt;
+      let steps = 0;
+
+      while (this._accumulator >= FIXED_DT && steps < 4 && this.state === 'RACING') {
+        this.raceElapsedMs += FIXED_DT;
+
+        for (const v of this.vehicles) {
+          if (!v.isAI) {
+            const ctrl = this.getPlayerControls(v.playerIndex);
+            this.updateHumanPhysics(v, ctrl, track);
+          } else {
+            this.updateAIPhysics(v, track);
+          }
         }
+
+        this.resolveAllCollisions();
+        this._accumulator -= FIXED_DT;
+        steps++;
       }
 
-      // Resolve OBB SAT Car-to-Car Collisions
-      this.resolveAllCollisions();
-
-      // Render 8-Layer Z-Depth Scene
       this.renderRaceScene();
     } else if (this.state === 'MENU') {
-      // Draw subtle background preview on canvas behind glassmorphic menu
+      this._accumulator = 0;
       const track = TRACKS_DB[this.selectedTrackId];
       const img = this.trackImages.get(track.id);
       if (img && img.complete && img.naturalWidth > 0) {
         this.ctx.drawImage(img, 0, 0, 1920, 1080);
       }
+    } else {
+      this._accumulator = 0;
     }
 
     requestAnimationFrame((ts) => this.mainLoop(ts));
